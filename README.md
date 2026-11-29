@@ -24,7 +24,8 @@ I work in three modes, and I name them honestly:
 
 | Mode | What it means | Where to look |
 | :--- | :--- | :--- |
-| **Public concepts** | Full engineering specifications for systems that don't exist yet. No code. No build intent. | `ARCH-MONOLITH`, `hexacore-monolith`, `AI-NATIVE-OS`, `daxsi-explorer`, `mobile_server_book`, `ai_module_cyberpunk`, `cascade` |
+| **Public concepts** | Full engineering specifications for systems that don't exist yet. No code. No build intent. | `COGNITIVE_HAVEN`, `ARCH-MONOLITH`, `hexacore-monolith`, `AI-NATIVE-OS`, `daxsi-explorer`, `quantum_sim`, `simbiosis_homes`, `strato_eye`, `mobile_server_book`, `ai_module_cyberpunk`, `cascade` |
+| **Public working prototypes** | Running open-source prototypes with automated test suites (`pytest`). | `bybit-hft-impulse-bot` |
 | **Philosophical hypotheses** | Structured "what if" documents about ASI, cognition, and the future. Argued, not asserted. | `matrix_v01` |
 | **Private working systems** | Running prototypes I build and maintain, but do not publish. | IRIS — a local AI companion with three-layer memory, compaction, and reflection loops, running on a 2-core CPU |
 
