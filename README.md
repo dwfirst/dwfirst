@@ -5,10 +5,10 @@
 
 <!-- TELEMETRY & STATUS STRIP -->
 <p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Topology" />
+  <img src="https://shields.io" alt="Runtime" />
+  <img src="https://shields.io" alt="Method" />
+  <img src="https://shields.io" alt="License" />
 </p>
 
 </div>
@@ -38,7 +38,7 @@ Every repository is an isolated node in a single connected topology, explicitly 
 | **[COGNITIVE_HAVEN](https://github.com)** | `○ SPEC` | `Umbrella Spec` | Master topology linking autonomous operator nodes, jurisdictional neutrality (*The Four Matrices*), and human-AI coordination protocols. |
 | **[daxsi-explorer](https://github.com)** | `○ SPEC` | `Kinetic Lab` | Mobile field-science platform (hyperspectral, LiDAR, edge NVIDIA cluster, thermal harvesting, Starlink orbital validation). `TRL 2–3` |
 | **[simbiosis_homes](https://github.com)** | `○ SPEC` | `Habitat / Energy` | Cold-climate modular architecture heated by waste thermal output from embedded compute spines. |
-| **[quantum_sim](https://github.com)** | `○ SPEC` | `Embodied AI` | Dual-track calibration curriculum for embodied agents transitioning from deterministic spaces to high-entropy physical environments. |
+| **[quantum_sim](https://github.com)** | `○ SPEC` | `Embodied AI` | Dual-track calibration curriculum for embodied agents transitioning from deterministic spaces to high-entropy physical reality. |
 | **[ARCH-MONOLITH](https://github.com)** | `○ SPEC` | `Hardened Infra` | EMP-shielded autonomous compute bunker specification with passive acoustic/thermal loops and FSOC optical uplink. |
 | **[matrix_v01](https://github.com)** | `○ SPEC` | `Hypothesis` | Structured inquiry into biological cognitive diversity as a structural bottleneck for superintelligence, with explicit ethical hard stops. |
 
@@ -72,13 +72,13 @@ Every repository is an isolated node in a single connected topology, explicitly 
 
 <div align="center">
 <p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="asyncio" />
+  <img src="https://shields.io" alt="PyQt6" />
+  <img src="https://shields.io" alt="llama.cpp" />
+  <img src="https://shields.io" alt="ONNX" />
+  <img src="https://shields.io" alt="ChromaDB" />
+  <img src="https://shields.io" alt="Bybit" />
 </p>
 </div>
 
@@ -93,9 +93,9 @@ Every repository is an isolated node in a single connected topology, explicitly 
 <div align="center">
 <br>
 <a href="https://github.com">
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Uplink" />
 </a>
 <a href="https://github.com">
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="Repositories" />
 </a>
 </div>
