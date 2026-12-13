@@ -1,98 +1,60 @@
-﻿# ARCHITECTING ORDER WITHIN HIGH-DIMENSIONAL CHAOS
+# Dwane Kimbrough (dwfirst)
+### Systems Architect · Speculative Designer · AI Workflow Engineer
 
-## `SYSTEMS ARCHITECT · PROMPT ARCHITECT · SPECULATIVE DESIGNER`
+I build interconnected system architectures, local-first AI runtimes, and speculative engineering blueprints. 
 
----
+My work spans two parallel tracks: **working software** built under strict hardware constraints, and **structured architectural lore**—a unified ecosystem of engineering specifications and design fiction exploring autonomous compute, embodied AI, and human-machine symbiosis.
 
-I don't write code line by line. I describe what a system should *become* — and tools, models, and people make it real.
-
-My work lives where `systems thinking`, `prompt architecture`, and `speculative design` meet. I read systems the way others read music: rhythm, tension, resolution. I can walk into a codebase, tool, or infrastructure and tell you what it *wants* to be — even before it gets there.
-
-I came from outside engineering — music, media, story. That's not a weakness. It's why I notice what engineers train themselves to ignore. Architecture isn't syntax. It's shape.
-
-**Some of what I design, I ship. Some, I only draft. Some, I raise in private. All three are real.** The method doesn't change — only the depth of implementation.
-
-I don't build products. I design *directions* — and sometimes I build working proofs on minimal hardware.
-
-**If you're building something that has no precedent — we should talk.**
+Rather than treating AI models as black-box generators, I use a disciplined, multi-model workflow: I define the topology, physical constraints, and failure modes, while using LLMs as specialized tools for decomposition, stress-testing, and implementation. Every line of shipped code and every architectural claim is audited against real-world limits.
 
 ---
 
-### `WHAT I ACTUALLY DO`
+### Ecosystem & Repository Map
 
-I work in three modes, and I name them honestly:
+All repositories in this profile are parts of a single connected topology (**COGNITIVE_HAVEN**) and are explicitly tagged by maturity (`[COTS]`, `[PROTO]`, `[CONCEPT]`, TRL):
 
-| Mode | What it means | Where to look |
-| :--- | :--- | :--- |
-| **Public concepts** | Full engineering specifications for systems that don't exist yet. No code. No build intent. | `COGNITIVE_HAVEN`, `ARCH-MONOLITH`, `hexacore-monolith`, `AI-NATIVE-OS`, `daxsi-explorer`, `quantum_sim`, `simbiosis_homes`, `strato_eye`, `mobile_server_book`, `ai_module_cyberpunk`, `cascade` |
-| **Public working prototypes** | Running open-source prototypes with automated test suites (`pytest`). | `bybit-hft-impulse-bot` |
-| **Philosophical hypotheses** | Structured "what if" documents about ASI, cognition, and the future. Argued, not asserted. | `matrix_v01` |
-| **Private working systems** | Running prototypes I build and maintain, but do not publish. | IRIS — a local AI companion with three-layer memory, compaction, and reflection loops, running on a 2-core CPU |
+#### 1. Working Software & Prototypes
+* **[bybit-hft-impulse-bot](https://github.com/dwfirst/bybit-hft-impulse-bot)** — Semi-automated HFT scalping terminal for Bybit V5 (`Python`, `asyncio`, `PyQt6`, `websockets`). Features tick-level momentum detection, twin order execution, persistent `RiskGuard`, and REST throttling.
+* **Private Local AI Runtime (v4.4)** *(Unpublished personal system)* — A fully portable, offline-first cognitive assistant engineered to run smoothly on constrained 2-core CPU hardware without a discrete GPU. Key engineering highlights:
+  * **Zero-Waste Reflection Loop:** Background memory consolidation using CPU cosine-similarity filtering (`rubert-tiny2-onnx`), low-level `llama.eval` token probing, `P_top1` early-exit gates, and direct KV-cache rollback (`kv_cache_seq_rm`).
+  * **Multi-Tier Memory & Compaction:** Automated context window summarization paired with hybrid vector/weight retrieval.
+  * **Isolated Tooling:** AST-validated local code execution sandbox with strict timeouts and a scriptless, one-way web search gateway.
 
-This table is the most honest thing in this README. It tells you where to look, what to expect, and what you will not find here.
+#### 2. Cognitive & Software Architectures (`[CONCEPT]` / `[PROTO]`)
+* **[cascade](https://github.com/dwfirst/cascade)** — Orchestration blueprint for a self-correcting Socratic debate engine (*Decomposer → Advocate/Critic → Judge*) with outcome-based strategy memory.
+* **[AI-NATIVE-OS](https://github.com/dwfirst/AI-NATIVE-OS)** — Conceptual specification for a sandboxed, model-agnostic operating environment.
 
----
+#### 3. Speculative Hardware, Habitats & Field Systems (`TRL 1–3`)
+* **[COGNITIVE_HAVEN](https://github.com/dwfirst/COGNITIVE_HAVEN)** — The umbrella architecture linking autonomous operator nodes, jurisdictional neutrality ("The Four Matrices"), and human-AI coordination protocols.
+* **[daxsi-explorer](https://github.com/dwfirst/daxsi-explorer)** — Engineering spec for a mobile, sensor-dense field laboratory (hyperspectral, LiDAR, edge NVIDIA cluster, thermal harvesting, orbital uplink).
+* **[simbiosis_homes](https://github.com/dwfirst/simbiosis_homes)** — Modular cold-climate residential architecture heated by waste energy from embedded compute clusters.
+* **[quantum_sim](https://github.com/dwfirst/quantum_sim)** — Dual-track curriculum and calibration blueprint for embodied AI transitioning from deterministic environments to high-entropy physical reality.
+* **[mobile_server_book](https://github.com/dwfirst/mobile_server_book)** & **[ai_module_cyberpunk](https://github.com/dwfirst/ai_module_cyberpunk)** — Fanless portable node designs and industrial brand concepts for local multi-device compute.
+* **[ARCH-MONOLITH](https://github.com/dwfirst/ARCH-MONOLITH)**, **[hexacore-monolith](https://github.com/dwfirst/hexacore-monolith)**, **[cryo_quantum_node](https://github.com/dwfirst/cryo_quantum_node)**, **[Camera_multiverse](https://github.com/dwfirst/Camera_multiverse)**, **[strato_eye](https://github.com/dwfirst/strato_eye)** — Hardened infrastructure, cryogenic sensor arrays, and high-altitude relay concepts.
 
-### `STACK`
-
-![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white&style=flat-square)
-![asyncio](https://img.shields.io/badge/asyncio-async-4B8BBE?style=flat-square)
-![PyQt6](https://img.shields.io/badge/PyQt6-6.x-41CD52?logo=qt&logoColor=white&style=flat-square)
-![llama-cpp](https://img.shields.io/badge/llama--cpp-python-000000?style=flat-square)
-![Chroma](https://img.shields.io/badge/Chroma-vector%20memory-FF6B6B?style=flat-square)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.x-FF4B4B?logo=streamlit&logoColor=white&style=flat-square)
-![Bybit](https://img.shields.io/badge/Bybit-API%20V5-F7A600?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
-
----
-
-### `CORE COMPETENCIES`
-
-- **`SYSTEMS ARCHITECTURE`** — Translating complex conceptual theories into balanced, robust, highly adaptive system layouts. Eliminating chaos through structural hierarchy.
-- **`PROMPT ARCHITECTURE`** — Designing instruction layers for language models — shaping not just what they say, but what they notice. This is a discipline, not a shortcut.
-- **`MEMORY & REFLECTION DESIGN`** — Designing layered memory systems (fast / working / long-term / vector) with compaction, consolidation, and reflection loops that run on constrained hardware.
-- **`CONCEPT RETENTION`** — Holding a system idea across many iterations without losing its shape. Most people lose the concept by the third prompt. I don't.
-- **`ECOSYSTEM DESIGN`** — Engineering efficient, ultra-low-latency asynchronous data streams grounded in natural balance and structural resilience.
-- **`HARDWARE GROUNDING`** — Trained hands. I've soldered, wired, and repaired the physical layer that systems live on. Concepts don't stay abstract when you know how a PCB smells when it burns.
+#### 4. Structured Hypotheses
+* **[matrix_v01](https://github.com/dwfirst/matrix_v01)** — Analytical inquiry into biological cognitive diversity as a potential bottleneck for future superintelligence, complete with ethical hard stops and counter-arguments.
 
 ---
 
-> *"Systems should be architected like ecosystems: scalable, efficient, and inherently balanced."*
+### Engineering Principles
+
+* **Honest Maturity & Limits:** Every concept repository separates commercially available tech (`[COTS]`) from speculative placeholders (`[CONCEPT]`) and includes explicit `LIMITATIONS.md` or `OPEN_QUESTIONS.md` sections.
+* **Constraints First:** Real architecture emerges from limits—whether it is a 2-core CPU thermal envelope, exchange rate limits, or off-grid power budgets.
+* **Symbiotic Co-Creation:** Full transparency on human-AI collaboration. Ideas, system topology, and final verification belong to the author; models serve as structured sparring partners and code generators.
+* **Dual Licensing:** Public specifications are open for non-commercial study and prototyping under **CC BY-NC-SA 4.0**, while commercial integration requires a separate agreement.
 
 ---
 
-### `HOW I WORK WITH MODELS`
+### Technical Stack
 
-I don't write prompts. I describe a system the way I would describe a piece of music: a metaphor first, then a shape, then the boundaries — and I often leave the boundaries open on purpose.
-
-Two independent AI agents that have worked with me on code described the same pattern from different angles:
-
-> *"You give a metaphor and a goal, not a specification — 'make it like Kid in Knight Rider' instead of 'add an indicator with a timeout'."*
-
-> *"You rewrite the task from the other side: not 'fix it', but 'why did this happen' — and you often find the problem before I do."*
-
-Both are true. I work in two modes:
-
-- **Generative mode** — fast, metaphorical, underdefined. I describe what the system should *feel* like, and I trust the model to fill the gaps. This is where ideas are born.
-- **Diagnostic mode** — slow, precise, causal. When something breaks, I stop describing and start asking "why". This is where ideas are tested.
-
-The weakness is real: I sometimes skip the plan check before saying "do it". The strength is also real: I hold a concept across more than three prompts, when most people lose the idea by the third.
-
-I define what a system should become. I am honest about where my specification ends and implementation begins. And I test ideas against real tasks, not against my own expectations.
+* **Core & Async:** Python 3.11/3.12, `asyncio`, `websockets`, native HTTP/SSE servers
+* **Local Inference & RAG:** `llama.cpp` (low-level eval & KV-cache control), `ONNX Runtime`, `ChromaDB`
+* **UI & Trading:** `PyQt6`, `qasync`, `pybit` (Bybit V5 API), custom HTML/JS interfaces
+* **Systems & Hardware:** Portable Windows/Linux environments, WMI telemetry, physical prototyping & electronics repair
 
 ---
 
-### `STATUS KEY`
+### Contact
 
-Every public repository of mine carries a status. Read it before you read the content:
-
-- **`Concept`** — vision and architecture defined, no implementation.
-- **`Specification`** — components, interfaces, budgets, and TRL defined. No build.
-- **`Hypothesis`** — a structured argument, not a product.
-- **`Private`** — exists and runs, but is not published.
-
----
-
-### `CONTACT`
-
-Open an issue on any repository if you're working on something adjacent: speculative hardware, local-first AI, memory architectures, or ASI ethics. I read everything. I answer when there is something real to say.
+Open to thoughtful discussions on local-first AI memory architectures, constrained-hardware inference, and speculative systems design. Feel free to open an issue in any repository or reach out directly via `[твой контакт]`.
