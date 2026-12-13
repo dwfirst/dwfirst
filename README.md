@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="Dwane Kimbrough — Systems Architect" width="100%" />
+  <img src="https://githubusercontent.com" alt="Dwane Kimbrough — Systems Architect" width="100%" />
 </div>
 
 ---
@@ -32,7 +32,7 @@ Every repository is an isolated node in a single connected topology, explicitly 
 | **[matrix_v01](https://github.com)** | `○ SPEC` | `Hypothesis` | Structured inquiry into biological cognitive diversity as a structural bottleneck for superintelligence, with explicit ethical hard stops. |
 
 <details>
-<summary><b><code>+ EXPAND FULL HARDWARE & SPECULATIVE INDEX (9 MORE NODES)</code></b></summary>
+<summary><b><code>+ EXPAND FULL HARDWARE & SPECULATIVE INDEX (10 MORE NODES)</code></b></summary>
 <br>
 
 * **[AI-NATIVE-OS](https://github.com)** — `○ SPEC` · Sandboxed, model-agnostic cognitive operating environment.
