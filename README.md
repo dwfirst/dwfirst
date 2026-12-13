@@ -1,16 +1,5 @@
 <div align="center">
-
-<!-- HEADER BANNER IN "TWILIGHT HEATHER" PALETTE (#17161B / #C792EA) -->
-<img src="https://vercel.app" width="100%" />
-
-<!-- TELEMETRY & STATUS STRIP -->
-<p>
-  <img src="https://shields.io" alt="Topology" />
-  <img src="https://shields.io" alt="Runtime" />
-  <img src="https://shields.io" alt="Method" />
-  <img src="https://shields.io" alt="License" />
-</p>
-
+  <img src="./banner.svg" alt="Dwane Kimbrough — Systems Architect" width="100%" />
 </div>
 
 ---
@@ -32,7 +21,7 @@ Every repository is an isolated node in a single connected topology, explicitly 
 
 | Node | State | Domain | Architectural Scope |
 | :--- | :---: | :--- | :--- |
-| **[Private Local Runtime](https://github.com)** | `● LIVE` | `Local AI / R&D` | Portable offline assistant (`v4.4`) running on **2-core CPU**. Features Zero-Waste reflection loops (`llama.eval`, `P_top1` early-exit, `kv_cache_seq_rm`), `rubert-tiny2` ONNX hybrid RAG, and AST-sandboxed tools. *(Unpublished personal build)* |
+| **Private Local Runtime** | `● LIVE` | `Local AI / R&D` | Portable offline assistant (`v4.4`) running on **2-core CPU**. Features Zero-Waste reflection loops (`llama.eval`, `P_top1` early-exit, `kv_cache_seq_rm`), `rubert-tiny2` ONNX hybrid RAG, and AST-sandboxed tools. *(Unpublished personal build)* |
 | **[bybit-hft-impulse-bot](https://github.com)** | `● LIVE` | `HFT / Async` | Semi-automated Bybit V5 scalping terminal (`Python`, `asyncio`, `PyQt6`). Tick-level momentum engine, twin order execution, persistent `RiskGuard`, and REST throttling. |
 | **[cascade](https://github.com)** | `◐ PROTO` | `Orchestration` | Self-correcting Socratic debate pipeline (*Decomposer → Advocate / Critic → Judge*) with outcome-weighted strategy memory. |
 | **[COGNITIVE_HAVEN](https://github.com)** | `○ SPEC` | `Umbrella Spec` | Master topology linking autonomous operator nodes, jurisdictional neutrality (*The Four Matrices*), and human-AI coordination protocols. |
@@ -71,15 +60,13 @@ Every repository is an isolated node in a single connected topology, explicitly 
 ```
 
 <div align="center">
-<p>
   <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="asyncio" />
+  <img src="https://shields.io" alt="Asyncio" />
   <img src="https://shields.io" alt="PyQt6" />
   <img src="https://shields.io" alt="llama.cpp" />
   <img src="https://shields.io" alt="ONNX" />
   <img src="https://shields.io" alt="ChromaDB" />
   <img src="https://shields.io" alt="Bybit" />
-</p>
 </div>
 
 ---
