@@ -1,88 +1,44 @@
-<div align="center">
-  <img src="https://githubusercontent.com" alt="Dwane Kimbrough — Systems Architect" width="100%" />
-</div>
+SYSTEMS ARCHITECT · PROMPT ARCHITECT · SPECULATIVE DESIGNER
 
----
+I design system architectures, local-first AI workflows, and technical specifications—directing models, tools, and code to turn structured ideas into working software.
+My work sits at the intersection of systems thinking, prompt architecture, and speculative design. Coming from a background in music, media, and hands-on hardware repair, I look at software through structure, resource limits, and physical constraints.
+Some of what I design, I ship as open-source prototypes. Some, I publish as formal engineering specifications. Some, I build and run privately.
+If you are working on local-first AI, memory pipelines, or experimental architectures—let's connect.
 
-### `01 // SIGNAL & METHOD`
+WHAT I BUILD & DESIGN
 
-I design interconnected system architectures, low-resource local AI runtimes, and speculative engineering blueprints.
+Every repository in this profile carries an explicit maturity status so you know exactly what to expect:
+• Working Prototypes ([LIVE]) — Running open-source tools with automated tests (pytest), such as bybit-hft-impulse-bot.
+• System Specifications ([SPEC]) — Complete architectural blueprints, interfaces, and hardware budgets (TRL 1–3), including COGNITIVE_HAVEN, daxsi-explorer, simbiosis_homes, quantum_sim, and 11 related hardware/software nodes.
+• Orchestration Concepts ([PROTO]) — Multi-agent debate and reasoning architectures like cascade.
+• Structured Hypotheses ([HYPOTHESIS]) — Analytical explorations of AI cognition and ethics, such as matrix_v01.
+• Private Systems ([PRIVATE]) — Active personal builds maintained for daily use, including an offline-first local AI assistant with multi-tier memory, KV-cache compaction, and reflection loops running on 2-core CPU hardware.
 
-My work runs on two synchronized tracks: **functional software** engineered under strict physical and compute envelopes, and **structured architectural lore**—a unified worldbuilding topology (**COGNITIVE_HAVEN**) exploring off-grid compute, embodied AI calibration, and human-machine symbiosis.
+STACK
 
-> **Symbiotic Workflow:** I define system boundaries, hardware budgets, and failure modes; language models serve as specialized instruments for decomposition, adversarial critique, and implementation. Every shipped line of code and every architectural claim is audited against real-world limits.
 
----
 
-### `02 // SYSTEM TOPOLOGY & REPOSITORY RACK`
 
-Every repository is an isolated node in a single connected topology, explicitly tagged by engineering maturity:
-`● LIVE` *(tested code)* · `◐ PROTO` *(bench/architecture)* · `○ SPEC` *(design blueprint & TRL 1–3)*
 
-| Node | State | Domain | Architectural Scope |
-| :--- | :---: | :--- | :--- |
-| **Private Local Runtime** | `● LIVE` | `Local AI / R&D` | Portable offline assistant (`v4.4`) running on **2-core CPU**. Features Zero-Waste reflection loops (`llama.eval`, `P_top1` early-exit, `kv_cache_seq_rm`), `rubert-tiny2` ONNX hybrid RAG, and AST-sandboxed tools. *(Unpublished personal build)* |
-| **[bybit-hft-impulse-bot](https://github.com)** | `● LIVE` | `HFT / Async` | Semi-automated Bybit V5 scalping terminal (`Python`, `asyncio`, `PyQt6`). Tick-level momentum engine, twin order execution, persistent `RiskGuard`, and REST throttling. |
-| **[cascade](https://github.com)** | `◐ PROTO` | `Orchestration` | Self-correcting Socratic debate pipeline (*Decomposer → Advocate / Critic → Judge*) with outcome-weighted strategy memory. |
-| **[COGNITIVE_HAVEN](https://github.com)** | `○ SPEC` | `Umbrella Spec` | Master topology linking autonomous operator nodes, jurisdictional neutrality (*The Four Matrices*), and human-AI coordination protocols. |
-| **[daxsi-explorer](https://github.com)** | `○ SPEC` | `Kinetic Lab` | Mobile field-science platform (hyperspectral, LiDAR, edge NVIDIA cluster, thermal harvesting, Starlink orbital validation). `TRL 2–3` |
-| **[simbiosis_homes](https://github.com)** | `○ SPEC` | `Habitat / Energy` | Cold-climate modular architecture heated by waste thermal output from embedded compute spines. |
-| **[quantum_sim](https://github.com)** | `○ SPEC` | `Embodied AI` | Dual-track calibration curriculum for embodied agents transitioning from deterministic spaces to high-entropy physical reality. |
-| **[ARCH-MONOLITH](https://github.com)** | `○ SPEC` | `Hardened Infra` | EMP-shielded autonomous compute bunker specification with passive acoustic/thermal loops and FSOC optical uplink. |
-| **[matrix_v01](https://github.com)** | `○ SPEC` | `Hypothesis` | Structured inquiry into biological cognitive diversity as a structural bottleneck for superintelligence, with explicit ethical hard stops. |
 
-<details>
-<summary><b><code>+ EXPAND FULL HARDWARE & SPECULATIVE INDEX (10 MORE NODES)</code></b></summary>
-<br>
 
-* **[AI-NATIVE-OS](https://github.com)** — `○ SPEC` · Sandboxed, model-agnostic cognitive operating environment.
-* **[hexacore-monolith](https://github.com)** — `○ SPEC` · Six heterogeneous chiplets arranged in hexagonal symmetry around a central hub.
-* **[mobile_server_book](https://github.com)** — `○ SPEC` · Fanless, subscription-free portable server node with full BOM and thermal tradeoffs.
-* **[ai_module_cyberpunk](https://github.com)** — `○ SPEC` · Industrial brand concept for a luxury 4-phone local swarm dock.
-* **[cryo_quantum_node](https://github.com)** — `○ SPEC` · Radiation-shielded 77 K NV-diamond hybrid compute and optical DC bridge (`TRL 2`).
-* **[Camera_multiverse](https://github.com)** — `○ SPEC` · 5-layer concentric cryogenic sensor array for physical randomness and entropy sinking (`TRL 1–2`).
-* **[strato_eye](https://github.com)** — `○ SPEC` · High-altitude stratospheric persistent observation and relay platform.
-* **[H-r](https://github.com)** · **[law_nod](https://github.com)** · **[HitHand-Aud](https://github.com)** — `○ SPEC` · Specialized protocol, governance, and audio/signal nodes.
 
-</details>
 
----
+CORE COMPETENCIES
 
-### `03 // CORE MODULES & STACK`
+• SYSTEMS ARCHITECTURE — Translating complex concepts into modular, adaptive layouts with clear component boundaries and failure modes.
+• PROMPT & WORKFLOW ARCHITECTURE — Designing structured instruction layers and multi-model pipelines while keeping architectural consistency across long iterations.
+• MEMORY & REFLECTION DESIGN — Building multi-tier memory systems (fast, working, long-term, vector) with context compaction and background consolidation on constrained hardware.
+• ECOSYSTEM & ASYNC DESIGN — Engineering low-latency asynchronous data pipelines and resilient execution loops.
+• HARDWARE GROUNDING — Hands-on background in electronics repair, wiring, and thermal/power budgeting—keeping software designs anchored in physical limits.
 
-```text
-┌───────────────────────────────────┬─────────────────────────────────────────────────────────┐
-│ RUNTIME & LOW-LEVEL INFERENCE     │ Python 3.11/3.12 · asyncio · llama.cpp · ONNX Runtime   │
-│ MEMORY & RETRIEVAL PIPELINES      │ ChromaDB · rubert-tiny2 · Context Compaction · KV-Cache │
-│ INTERFACE & REAL-TIME TELEMETRY   │ PyQt6 · qasync · WebSockets · Native HTTP/SSE · WMI     │
-│ HARDWARE & PHYSICAL GROUNDING     │ Electronics Repair · Thermal/Power Budgets · COTS Edge  │
-└───────────────────────────────────┴─────────────────────────────────────────────────────────┘
-```
+HOW I WORK WITH MODELS
 
-<div align="center">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="Asyncio" />
-  <img src="https://shields.io" alt="PyQt6" />
-  <img src="https://shields.io" alt="llama.cpp" />
-  <img src="https://shields.io" alt="ONNX" />
-  <img src="https://shields.io" alt="ChromaDB" />
-  <img src="https://shields.io" alt="Bybit" />
-</div>
+I treat language models as specialized engineering instruments rather than black-box generators, working across two distinct modes:
+• Generative Mode — Defining the target behavior, system shape, and constraints first, then iterating rapidly to explore architectural options.
+• Diagnostic Mode — Slowing down for causal root-cause analysis whenever something breaks—testing assumptions against real edge cases rather than patching symptoms.
+Ideas, system boundaries, and final code verification remain strictly under human control. Every public specification separates off-the-shelf components ([COTS]) from conceptual designs ([CONCEPT]) and documents honest technical limits.
 
----
+CONTACT
 
-### `04 // DESIGN PRINCIPLES & UPLINK`
-
-* **Honest Boundaries:** Every specification separates off-the-shelf hardware (`[COTS]`) from conceptual placeholders (`[CONCEPT]`) and documents failure modes in `LIMITATIONS.md`.
-* **Constraints as Engines:** Good architecture comes from strict envelopes—2-core CPUs, exchange rate limits, or off-grid thermal budgets.
-* **Open Research, Protected Commercials:** Specifications are available for non-commercial study under **CC BY-NC-SA 4.0**; commercial deployment requires a direct agreement.
-
-<div align="center">
-<br>
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Uplink" />
-</a>
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Repositories" />
-</a>
-</div>
+Open to discussions on local-first AI, memory architectures, speculative hardware, and systems design. Feel free to open an issue in COGNITIVE_HAVEN or any relevant repository.
