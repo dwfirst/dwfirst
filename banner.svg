@@ -17,45 +17,34 @@
     </pattern>
   </defs>
 
-  <!-- Main Chassis -->
   <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#bgGrad)" stroke="#2e2938" stroke-width="1.5"/>
   <rect x="1" y="1" width="898" height="208" rx="14" fill="url(#grid)"/>
-
-  <!-- Top Glow Line -->
   <rect x="40" y="1" width="820" height="1.5" fill="url(#neonLine)"/>
 
-  <!-- Top Telemetry Bar -->
   <circle cx="32" cy="28" r="4" fill="#c792ea"/>
   <text x="46" y="32" fill="#8e889e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">SYS.NODE // COGNITIVE_HAVEN · TOPOLOGY v4.4</text>
   <text x="868" y="32" text-anchor="end" fill="#89ddff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1">STATUS: NOMINAL [2-CORE / COTS]</text>
   <line x1="24" y1="46" x2="876" y2="46" stroke="#2e2938" stroke-width="1"/>
 
-  <!-- Main Title -->
   <text x="32" y="102" fill="#ece8f5" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="1">DWANE KIMBROUGH</text>
   <text x="415" y="102" fill="#c792ea" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="400">// dwfirst</text>
 
-  <!-- Subtitle -->
   <text x="32" y="132" fill="#a9a2ba" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="0.8">SYSTEMS ARCHITECT · SPECULATIVE DESIGNER · LOCAL-FIRST AI WORKFLOWS</text>
 
-  <!-- Bottom VST Parameter Modules -->
   <line x1="24" y1="154" x2="876" y2="154" stroke="#2e2938" stroke-width="1"/>
 
-  <!-- Module 1 -->
   <rect x="32" y="166" width="195" height="26" rx="6" fill="#17161b" stroke="#352f42" stroke-width="1"/>
   <circle cx="46" cy="179" r="3" fill="#c792ea"/>
   <text x="58" y="183" fill="#d4cde3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">RUNTIME: LOCAL-FIRST</text>
 
-  <!-- Module 2 -->
   <rect x="240" y="166" width="205" height="26" rx="6" fill="#17161b" stroke="#352f42" stroke-width="1"/>
   <circle cx="254" cy="179" r="3" fill="#89ddff"/>
   <text x="266" y="183" fill="#d4cde3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">MEMORY: KV-CACHE / RAG</text>
 
-  <!-- Module 3 -->
   <rect x="458" y="166" width="205" height="26" rx="6" fill="#17161b" stroke="#352f42" stroke-width="1"/>
   <circle cx="472" cy="179" r="3" fill="#c792ea"/>
   <text x="484" y="183" fill="#d4cde3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">METHOD: SYMBIOTIC AI</text>
 
-  <!-- Module 4 -->
   <rect x="676" y="166" width="192" height="26" rx="6" fill="#17161b" stroke="#352f42" stroke-width="1"/>
   <circle cx="690" cy="179" r="3" fill="#89ddff"/>
   <text x="702" y="183" fill="#d4cde3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">LICENSE: CC BY-NC-SA</text>
