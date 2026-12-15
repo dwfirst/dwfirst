@@ -54,15 +54,15 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 
 ### Stack & Tooling
 
-![C++17](https://shields.io)
-![CMake](https://shields.io)
-![Python](https://shields.io)
-![asyncio](https://shields.io)
-![PyQt6](https://shields.io)
-![llama-cpp](https://shields.io)
-![Chroma](https://shields.io)
-![Bybit](https://shields.io)
-![Git](https://shields.io)
+![C++17]
+![CMake]
+![Python]
+![asyncio]
+![PyQt6]
+![llama-cpp]
+![Chroma]
+![Bybit]
+![Git]
 
 ---
 
