@@ -49,21 +49,23 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | **[AI-NATIVE-OS](https://github.com)** | Model-agnostic OS architecture separating an immutable Linux host, root-isolated container sandboxes, and an ephemeral Wayland UI. | OS Concept · **Outline** |
 | **[matrix_v01](https://github.com/dwfirst/matrix_v01)** | Structured philosophical and economic hypothesis examining biological cognitive diversity as a binding constraint on ASI scaling. | Analytical Essay · **Hypothesis** |
 | **[H-r](https://github.com)** | Exploratory repository in active development. | **WIP** |
-
+$readme = "D:\done_it_project\dwfirst\README.md"; $u = "https://shields.io"; $block = @"
 ---
 
 ### Stack & Tooling
 
 **Audio DSP & Native Systems**  
-![C++17](https://shields.io) ![CMake](https://shields.io) ![VST3](https://shields.io)
+![C++17]($u/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![CMake]($u/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white) ![VST3]($u/VST3-18181B?style=flat-square&logo=steinberg&logoColor=white)
 
 **Local AI & Memory Engines**  
-![Python](https://shields.io) ![llama.cpp](https://shields.io) ![Chroma](https://shields.io)
+![Python]($u/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![llama.cpp]($u/llama.cpp-18181B?style=flat-square&logo=meta&logoColor=white) ![Chroma]($u/Chroma-FF6B35?style=flat-square&logo=databricks&logoColor=white)
 
 **Execution, UI & Tooling**  
-![asyncio](https://shields.io) ![PyQt6](https://shields.io) ![Bybit](https://shields.io) ![Git](https://shields.io)
+![asyncio]($u/asyncio-2B5B84?style=flat-square&logo=python&logoColor=white) ![PyQt6]($u/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white) ![Bybit]($u/Bybit-F7A600?style=flat-square&logo=bitcoin&logoColor=black) ![Git]($u/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
+"@; $text = Get-Content $readme -Encoding UTF8 -Raw; $text = [regex]::Replace($text, '(?s)---\s*### Stack & Tooling.*?---', $block); Set-Content $readme -Value $text -Encoding UTF8; Select-String -Path $readme -Pattern "shields.io"
+
 
 
 ### How I Work
