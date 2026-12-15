@@ -52,15 +52,13 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 $readme = "D:\done_it_project\dwfirst\README.md"; $u = "https://shields.io"; $block = @"
 ### Stack & Tooling
 
-**Audio DSP & Native Systems**  
-![C++17](./badges/cpp17.svg) ![CMake](./badges/cmake.svg) ![VST3](./badges/vst3.svg)
+### Stack & Tooling
 
-**Local AI & Memory Engines**  
-![Python](./badges/python.svg) ![llama.cpp](./badges/llamacpp.svg) ![Chroma](./badges/chroma.svg)
-
-**Execution, UI & Tooling**  
-![asyncio](./badges/asyncio.svg) ![PyQt6](./badges/pyqt6.svg) ![Bybit](./badges/bybit.svg) ![Git](./badges/git.svg)
-
+| Domain | Technologies & Runtime |
+| :--- | :--- |
+| **Audio DSP & Native** | `C++17` · `CMake` · `VST3 SDK-free` · `Win32 / GDI+` |
+| **Local AI & Memory** | `Python 3.12` · `llama.cpp (GGUF)` · `ChromaDB` · `rubert-tiny2` |
+| **Execution & UI** | `asyncio` · `PyQt6` · `Bybit V5 API` · `Git` |
 
 
 ### How I Work
