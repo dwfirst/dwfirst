@@ -55,15 +55,16 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 ### Stack & Tooling
 
 **Audio DSP & Native Systems**  
-![C++17](https://shields.io) ![CMake](https://shields.io) !VST3
+![C++17](https://shields.io) ![CMake](https://shields.io) ![VST3](https://shields.io)
 
 **Local AI & Memory Engines**  
-![Python](https://shields.io) ![llama-cpp](https://shields.io) ![Chroma](https://shields.io)
+![Python](https://shields.io) ![llama.cpp](https://shields.io) ![Chroma](https://shields.io)
 
 **Execution, UI & Tooling**  
 ![asyncio](https://shields.io) ![PyQt6](https://shields.io) ![Bybit](https://shields.io) ![Git](https://shields.io)
 
 ---
+
 
 ### How I Work
 
