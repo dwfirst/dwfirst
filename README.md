@@ -49,8 +49,6 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | **[AI-NATIVE-OS](https://github.com)** | Model-agnostic OS architecture separating an immutable Linux host, root-isolated container sandboxes, and an ephemeral Wayland UI. | OS Concept · **Outline** |
 | **[matrix_v01](https://github.com/dwfirst/matrix_v01)** | Structured philosophical and economic hypothesis examining biological cognitive diversity as a binding constraint on ASI scaling. | Analytical Essay · **Hypothesis** |
 | **[H-r](https://github.com)** | Exploratory repository in active development. | **WIP** |
-$readme = "D:\done_it_project\dwfirst\README.md"; $u = "https://shields.io"; $block = @"
-### Stack & Tooling
 
 ### Stack & Tooling
 
