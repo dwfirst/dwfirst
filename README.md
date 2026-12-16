@@ -35,6 +35,7 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | **[cryo_quantum_node](https://github.com)** | Mobile, radiation-shielded 77 K NV-diamond hybrid compute and optical DC bridge unit. | Hardware Spec · **TRL 2** |
 | **[Camera_multiverse](https://github.com)** | 5-layer concentric cryogenic sensor array (77 K LN2 veto + solid-state CEvNS recoil core) for physical entropy harvesting. | Applied Physics Spec · **TRL 1–2** |
 | **[quantum_sim](https://github.com)** | Dual-track sim-to-real robotics curriculum and four-cluster entropy calibration blueprint for embodied AI. | System Spec · **TRL 1–2** |
+| [**embodied-reasoning-bench**](https://github.com/dwfirst/embodied-reasoning-bench) | Adversarial multi-turn cognitive probes testing physical geometry, resource parasitism, and systemic duty vs. local empathy in embodied AI. | Cognitive Benchmark · **TRL 2** |
 | **[ai_module_cyberpunk](https://github.com)** | Industrial and brand concept for a luxury 4-smartphone local compute swarm dock aimed at flagship OEM R&D (Google, Apple, Samsung). | Brand / HW Concept · **v0.1** |
 
 ---
