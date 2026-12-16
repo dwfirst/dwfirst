@@ -27,6 +27,7 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | Repository | Scope | Maturity |
 | :--- | :--- | :--- |
 | **[daxsi-explorer](https://github.com/dwfirst/daxsi-explorer)** | Kinetic field-science lab on Cybertruck: 448 GB VRAM edge NVIDIA cluster, snapshot hyperspectral sensors, Starlink orbital validation. | Engineering Spec · **TRL 2–3** |
+| [**optibolt-grid**](https://github.com/dwfirst/optibolt-grid) | Decentralized 5 km road neural cells combining screw-anchored optical markers, autonomous patrol drones, and cloud-free edge reflex loops. | System & HW Spec · **TRL 1–2** |
 | **[simbiosis_homes](https://github.com)** | Modular cold-climate residential habitat heated by waste heat from a hot-swappable AI compute spine with greenhouse integration. | Architectural Spec · **Concept** |
 | **[mobile_server_book](https://github.com/dwfirst/mobile_server_book)** | Portable, fanless, off-grid server node for local hosting and storage. Includes BOM, thermal limits, and trade-offs. | Hardware Spec · **Concept** |
 | **[law_nod](https://github.com)** | Air-gapped local multi-tier LLM cluster (`14B` → `70B` → `120B`) with Qdrant RAG and Firecracker MicroVM airlock for confidential legal/domain auditing. | System Spec · **TRL 1–2** |
