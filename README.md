@@ -1,6 +1,4 @@
-﻿![Banner](./banner.svg)
-
-# Dwane Kimbrough (dwfirst)
+﻿# Dwane Kimbrough (dwfirst)
 
 **Audio Engineer · Hardware Tech · Systems & Local-AI Builder**
 
