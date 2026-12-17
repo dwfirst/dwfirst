@@ -1,20 +1,20 @@
-# Dwane Kimbrough (`dwfirst`)
+﻿![Banner](./banner.svg)
 
-**Systems Architect · DSP & Local-AI Builder · Speculative Hardware Designer**
+# Dwane Kimbrough (dwfirst)
 
-I design system architectures, build working software on constrained hardware, and write detailed engineering specifications for autonomous compute and physical-world interfaces.
+**Audio Engineer · Hardware Tech · Systems & Local-AI Builder**
 
-My background spans music production, audio engineering, and hands-on electronics repair. That shapes how I build: every system—whether a zero-latency C++17 audio plugin, a tick-level trading terminal, or a cold-climate compute habitat—is defined by hard physical, thermal, and latency budgets before a single abstraction is added.
+[![Shipped](https://img.shields.io/badge/Code-Shipped_Software-2ea44f?style=for-the-badge)](#1-shipped-software--active-builds) [![Specs](https://img.shields.io/badge/Blueprints-Hardware_&_Specs-0078D6?style=for-the-badge)](#2-engineering-specifications--hardware-blueprints) [![Concepts](https://img.shields.io/badge/Lab-Concepts_&_Essays-555555?style=for-the-badge)](#3-umbrella-architectures-design-fiction--hypotheses) [![HitHand Downloads](https://img.shields.io/github/downloads/dwfirst/HitHand-Audio/total?style=for-the-badge&label=HitHand%20Audio%20Downloads&color=brightgreen)](https://github.com/dwfirst/HitHand-Audio/releases/latest)
 
-I work in a human-directed, AI-assisted engineering loop: I define the architecture, constraints, failure modes, and acceptance criteria; LLM tools accelerate implementation and documentation; everything that ships is compiled, stress-tested, and validated by me on real hardware and live data.
+My background is music production, audio engineering, and hands-on electronics repair. Because I've spent years fixing real hardware and mixing tracks, I hate bloated software, cloud lock-in, and unnecessary abstractions.
 
----
+Everything here is built for practical use on constrained local machines: zero-latency C++17 audio plugins, tick-level trading tools, offline AI memory engines, and hardware blueprints grounded in real power and thermal limits. AI tools help me write and refactor faster, while I handle the architecture, compile every build, and stress-test it on live hardware.
 
 ### 1. Shipped Software & Active Builds
 
 | Project | What It Is | Stack & Status |
 | :--- | :--- | :--- |
-| **[HitHand-Audio](https://github.com)** | Boutique zero-latency VST3 audio suite (`Hithand1` channel strip, `Hithand2` vocal reverb, `Hithand3` psychoacoustic master/translation analyzer). Zero runtime bloat, no DRM. | C++17, CMake, Win x64 VST3 · **Active Release (`v1.0`, MIT)** |
+| **[HitHand-Audio](https://github.com)** | Boutique zero-latency VST3 audio suite (`Hithand1` channel strip, `Hithand2` vocal reverb, `Hithand3` psychoacoustic master/translation analyzer). Zero runtime bloat, no DRM. | C++17, CMake, Win x64 / macOS Universal VST3 · **Active Release (`v1.0`, MIT)** |
 | **[bybit-hft-impulse-bot](https://github.com)** | Semi-automated HFT scalping terminal for Bybit perpetual futures catching micro-rebounds after liquidation cascades. Includes `RiskGuard`, throttled REST proxy, and server-side SL. | Python 3.11+, `asyncio`, `PyQt6`, `pybit` V5 · **Working Prototype (MIT)** |
 | **IRIS (`v4.4`)** *(Private)* | Portable local-first AI brain running strictly on CPU without cloud dependencies. Features multi-layer memory (`rubert-tiny2` + Chroma), KV-cache rollback dream cycles, and sandboxed code self-inspection. | Python 3.12, `llama.cpp` (GGUF), Chroma, Native HTTP/SSE · **Active Private System** |
 
@@ -50,7 +50,7 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | **[hexacore-monolith](https://github.com)** | Six heterogeneous chiplets (`CPU`, `GPU`, `2× NPU`, `2× DDR7`) in hexagonal symmetry around a shared UCIe/L4 central hub. | Processor Concept · **Design Fiction** |
 | **[AI-NATIVE-OS](https://github.com)** | Model-agnostic OS architecture separating an immutable Linux host, root-isolated container sandboxes, and an ephemeral Wayland UI. | OS Concept · **Outline** |
 | **[matrix_v01](https://github.com/dwfirst/matrix_v01)** | Structured philosophical and economic hypothesis examining biological cognitive diversity as a binding constraint on ASI scaling. | Analytical Essay · **Hypothesis** |
-| **[H-r](https://github.com)** | Exploratory repository in active development. | **WIP** |
+| **[H-r](https://github.com)** | Exploratory repository in active development. | [**WIP**](https://github.com/dwfirst/WIP) |
 
 ### Stack & Tooling
 
@@ -61,13 +61,11 @@ I work in a human-directed, AI-assisted engineering loop: I define the architect
 | **Execution & UI** | `asyncio` · `PyQt6` · `Bybit V5 API` · `Git` |
 
 
-### How I Work
+### How I Build
 
-* **Generative framing, diagnostic debugging:** I start from system topology, physical metaphors, and hard constraints—and switch to strict causal root-cause analysis when testing or breaking a build.
-* **No hidden maturity:** Every repository explicitly separates what is `[COTS]` (buildable today), `[PROTO]` (lab-validated), and `[CONCEPT]` (speculative architecture).
-* **Hardware-first realism:** Thermal dissipation, power envelopes, latency, and offline autonomy take priority over cloud abstractions.
-
----
+- **Fix first, abstract later:** Having repaired physical electronics, I look at heat, power, latency, and failure points before writing code.
+- **Honest labels:** Every repo is clearly marked as working code, a lab prototype, or a conceptual spec—no vaporware.
+- **Zero cloud dependency:** Everything is designed to run offline on local hardware you actually own.
 
 ### Licensing & Contact
 
