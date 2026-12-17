@@ -1,4 +1,6 @@
-﻿# Dwane Kimbrough (dwfirst)
+﻿[![COGNITIVE HAVEN](https://img.shields.io/badge/COGNITIVE_HAVEN-Flagship_Umbrella_Architecture-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.comdwfirst/COGNITIVE_HAVEN)
+
+# Dwane Kimbrough (dwfirst)
 
 **Audio Engineer · Hardware Tech · Systems & Local-AI Builder**
 
