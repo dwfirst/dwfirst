@@ -1,4 +1,4 @@
-[![COGNITIVE HAVEN](https://img.shields.io/badge/COGNITIVE_HAVEN-Flagship_Umbrella_Architecture-00E5FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/dwfirst/COGNITIVE_HAVEN)
+[![COGNITIVE HAVEN](https://img.shields.io/badge/COGNITIVE_HAVEN-Flagship_Umbrella_Architecture-6F9E8E?style=for-the-badge&logo=github&logoColor=black)](https://github.com/dwfirst/COGNITIVE_HAVEN)
 
 # Dwane Kimbrough (dwfirst)
 
@@ -73,5 +73,6 @@ Everything here is built for practical use on constrained local machines: zero-l
 * **Open-Source Software (`HitHand-Audio`, `bybit-hft-impulse-bot`):** Licensed under **MIT**.
 * **Architectural Specifications & Design Fiction:** Licensed under **CC BY-NC-SA 4.0** (free for non-commercial study and prototyping with attribution; commercial deployment requires a separate agreement).
 * **Contact:** Open an issue on any repository if you are working on low-latency audio DSP, local-first AI memory systems, or edge compute hardware.
+
 
 
