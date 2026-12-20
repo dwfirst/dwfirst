@@ -5,7 +5,7 @@
 **Audio Engineer · Hardware Tech · Systems & Local-AI Builder**
 
 [![Shipped](https://img.shields.io/badge/Code-Shipped_Software-2ea44f?style=for-the-badge)](#1-shipped-software--active-builds) [![Specs](https://img.shields.io/badge/Blueprints-Hardware_&_Specs-0078D6?style=for-the-badge)](#2-engineering-specifications--hardware-blueprints) [![Concepts](https://img.shields.io/badge/Lab-Concepts_&_Essays-555555?style=for-the-badge)](#3-umbrella-architectures-design-fiction--hypotheses) [![HitHand Downloads](https://img.shields.io/github/downloads/dwfirst/HitHand-Audio/total?style=for-the-badge&label=HitHand%20Audio%20Downloads&color=1B3B6F)](https://github.com/dwfirst/HitHand-Audio/releases/latest)
-[![HitHand Master Downloads](https://img.shields.io/github/downloads/dwfirst/HitHand_master/total?style=for-the-badge&label=HitHand%20Master%20Downloads&color=1B3B6F)](https://https://github.com/releases)
+[![HitHand Master Downloads](https://shields.io)](https://github.com/dwfirst/HitHand_master/releases)
 
 My background is music production, audio engineering, and hands-on electronics repair. Because I've spent years fixing real hardware and mixing tracks, I hate bloated software, cloud lock-in, and unnecessary abstractions.
 
